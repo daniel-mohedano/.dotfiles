@@ -11,9 +11,9 @@ export EDITOR="nvim"
 # !! Contents within this block are managed by juliaup !!
 
 case ":$PATH:" in
-*:/Users/daniel.mohedano/.juliaup/bin:*) ;;
+*:$HOME/.juliaup/bin:*) ;;
 *)
-    export PATH=/Users/daniel.mohedano/.juliaup/bin${PATH:+:${PATH}}
+    export PATH=$HOME/.juliaup/bin${PATH:+:${PATH}}
     ;;
 esac
 # <<< juliaup initialize <<<

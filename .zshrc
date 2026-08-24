@@ -32,7 +32,7 @@ source $ZSH/oh-my-zsh.sh
 
 # >>> juliaup initialize >>>
 # !! Contents within this block are managed by juliaup !!
-path=('/Users/daniel.mohedano/.juliaup/bin' $path)
+path=("$HOME/.juliaup/bin" $path)
 export PATH
 # <<< juliaup initialize <<<
 

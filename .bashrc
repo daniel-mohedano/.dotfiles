@@ -27,9 +27,9 @@ PS1='\[\e[90m\][\u@\h\[\e[0m\] \[\e[92;1m\]\w\[\e[0;90m\]](\[\e[33;3m\]${PS1_CMD
 # >>> juliaup initialize >>>
 # !! Contents within this block are managed by juliaup !!
 case ":$PATH:" in
-*:/Users/daniel.mohedano/.juliaup/bin:*) ;;
+*:$HOME/.juliaup/bin:*) ;;
 *)
-    export PATH=/Users/daniel.mohedano/.juliaup/bin${PATH:+:${PATH}}
+    export PATH=$HOME/.juliaup/bin${PATH:+:${PATH}}
     ;;
 esac
 # <<< juliaup initialize <<<
