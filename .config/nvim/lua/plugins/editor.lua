@@ -39,6 +39,10 @@ return {
           files = { hidden = true, ignored = true },
           grep = { hidden = true },
           grep_word = { hidden = true },
+          notifications = {
+            layout = { preset = "default" },
+            win = { preview = { wo = { wrap = true } } },
+          },
         },
         win = {
           input = {
