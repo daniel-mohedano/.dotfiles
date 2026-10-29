@@ -2,9 +2,8 @@ return {
   {
     "saghen/blink.cmp",
     opts = {
-      sources = {
-        -- default cmdline sources
-        cmdline = function()
+      cmdline = {
+        sources = function()
           local type = vim.fn.getcmdtype()
           if type == "/" or type == "?" then
             return { "buffer" }
@@ -20,7 +19,7 @@ return {
     },
   },
   {
-    "echasnovski/mini.pairs",
+    "nvim-mini/mini.pairs",
     opts = {
       modes = { insert = true, command = false, terminal = false },
     },
