@@ -33,4 +33,4 @@ post_processing = true
 persist = false
 command = { program = "/usr/bin/open" }
 mouse = { enabled = true }
-binding = { key = "U", mods = "Command|Shift" }
+binding = { key = "L", mods = "Command|Shift" }
