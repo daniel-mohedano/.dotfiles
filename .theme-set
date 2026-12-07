@@ -39,6 +39,14 @@ theme() {
         touch "${HOME}/.config/alacritty/alacritty.toml"
     fi
 
+    # ghostty
+    if [ -d "${HOME}/.config/ghostty" ]; then
+        ln -sf "${HOME}/.config/ghostty/theme-${mode}" "${HOME}/.config/ghostty/theme-active"
+        if [ "$(osascript -e 'application "Ghostty" is running' 2>/dev/null)" = "true" ]; then
+            osascript -e 'tell application "Ghostty" to perform action "reload_config" on focused terminal of selected tab of front window' >/dev/null 2>&1
+        fi
+    fi
+
     # tmux (only if a server is reachable)
     if command -v tmux >/dev/null 2>&1 && tmux info >/dev/null 2>&1; then
         tmux source-file "${HOME}/.config/tmux/theme-${mode}.conf"
