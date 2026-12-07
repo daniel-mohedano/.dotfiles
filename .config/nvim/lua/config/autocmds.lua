@@ -32,6 +32,7 @@ vim.api.nvim_create_autocmd({ "FileType", "BufRead", "BufNewFile" }, {
     vim.bo.expandtab = true
   end,
 })
+
 vim.api.nvim_create_autocmd({ "FileType", "BufRead", "BufNewFile" }, {
   pattern = { "go" },
   callback = function(args)
@@ -41,6 +42,17 @@ vim.api.nvim_create_autocmd({ "FileType", "BufRead", "BufNewFile" }, {
     vim.bo.expandtab = false
   end,
 })
+
+vim.api.nvim_create_autocmd({ "FileType", "BufRead", "BufNewFile" }, {
+  pattern = { "fortran" },
+  callback = function()
+    vim.bo.shiftwidth = 3
+    vim.bo.tabstop = 3
+    vim.bo.softtabstop = 3
+    vim.bo.expandtab = true
+  end,
+})
+
 vim.api.nvim_create_autocmd({ "FileType", "BufRead", "BufNewFile" }, {
   pattern = { "markdown" },
   callback = function()
