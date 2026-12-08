@@ -31,7 +31,6 @@ theme() {
 
     # starship
     export STARSHIP_CONFIG="$(theme_starship_config "$mode")"
-    ln -sf "$STARSHIP_CONFIG" "${HOME}/.config/starship.toml"
 
     # ghostty
     if [ -d "${HOME}/.config/ghostty" ]; then
