@@ -24,17 +24,17 @@ export EDITOR="nvim"
 # path to your Oh My Zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
 
-# enable vim mode
-bindkey -v
+# zsh-vi-mode settings; the plugin switches to vi mode itself on first prompt
+ZVM_VI_INSERT_ESCAPE_BINDKEY=kj
 
 plugins=(
     colored-man-pages
     git
     jsontools
-#		ssh-agent
+    # ssh-agent
     zsh-autosuggestions
     zsh-syntax-highlighting
-		zsh-vi-mode
+    zsh-vi-mode
 )
 
 source $ZSH/oh-my-zsh.sh
@@ -46,7 +46,6 @@ export PATH
 # <<< juliaup initialize <<<
 
 # User configuration
-ZVM_VI_INSERT_ESCAPE_BINDKEY=kj
 [ -f ~/.aliases ] && source ~/.aliases
 
 # node: nvm costs ~0.12s per shell, but node/npm must be on PATH for tools that
