@@ -23,7 +23,6 @@ return {
     opts = {
       modes = { insert = true, command = false, terminal = false },
     },
-    cond = true, -- explicitly enable in vscode
   },
   {
     "tpope/vim-fugitive",
@@ -32,10 +31,8 @@ return {
   },
   {
     "nvim-treesitter/nvim-treesitter",
-    cond = true, -- explicitly enable in vscode
   },
   {
     "folke/flash.nvim",
-    cond = true, -- explicitly enable in vscode
   },
 }
