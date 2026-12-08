@@ -35,9 +35,10 @@ theme() {
     # ghostty
     if [ -d "${HOME}/.config/ghostty" ]; then
         ln -sf "${HOME}/.config/ghostty/theme-${mode}" "${HOME}/.config/ghostty/theme-active"
-        if [ "$(osascript -e 'application "Ghostty" is running' 2>/dev/null)" = "true" ]; then
-            osascript -e 'tell application "Ghostty" to perform action "reload_config" on focused terminal of selected tab of front window' >/dev/null 2>&1
-        fi
+        # Ghostty (both the GTK and macOS apps) reloads its config on SIGUSR2.
+        # Without this the running single instance keeps the old palette; new
+        # windows reuse the config loaded at startup too.
+        pkill -USR2 -x ghostty 2>/dev/null || true
     fi
 
     # tmux (only if a server is reachable)
