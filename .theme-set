@@ -33,12 +33,6 @@ theme() {
     export STARSHIP_CONFIG="$(theme_starship_config "$mode")"
     ln -sf "$STARSHIP_CONFIG" "${HOME}/.config/starship.toml"
 
-    # alacritty
-    if [ "$ALACRITTY" = "true" ]; then
-        ln -sf "${HOME}/.config/alacritty/theme-${mode}.toml" "${HOME}/.config/alacritty/theme-active.toml"
-        touch "${HOME}/.config/alacritty/alacritty.toml"
-    fi
-
     # ghostty
     if [ -d "${HOME}/.config/ghostty" ]; then
         ln -sf "${HOME}/.config/ghostty/theme-${mode}" "${HOME}/.config/ghostty/theme-active"

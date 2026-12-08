@@ -1,5 +1,4 @@
 .DS_Store
 .julia/
-.config/alacritty/theme-active.toml
 .config/ghostty/theme-active
 .theme-current
