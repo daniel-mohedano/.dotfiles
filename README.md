@@ -18,7 +18,7 @@ Configuration using:
     - settings split across `.config/dotfiles/zsh/` (`00-env`, `10-omz`, `20-tools`, `30-aliases`)
     - `~/.config-work`, sourced if present, for machine-specific bits (untracked)
 - [`eza`](https://github.com/eza-community/eza): `ls` alternative
-- [`neovim`](https://neovim.io): editor, configured with [`LazyVim`](https://www.lazyvim.org/)
+- [`neovim`](https://neovim.io): editor, configured with [`LazyVim`](https://www.lazyvim.org/) (needs neovim >= 0.12)
 - [`ghostty`](https://ghostty.org): terminal
 - [`tmux`](https://github.com/tmux/tmux): terminal multiplexer
     - [`tpm`](https://github.com/tmux-plugins/tpm): tmux plugin manager, plugins live in `~/.tmux/plugins`
