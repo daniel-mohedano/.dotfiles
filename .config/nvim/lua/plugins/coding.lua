@@ -32,11 +32,6 @@ return {
   },
   {
     "nvim-treesitter/nvim-treesitter",
-    opts = {
-      ensure_installed = {
-        "julia",
-      },
-    },
     cond = true, -- explicitly enable in vscode
   },
   {
