@@ -48,3 +48,8 @@ export PATH
 # User configuration
 ZVM_VI_INSERT_ESCAPE_BINDKEY=kj
 [ -f ~/.aliases ] && source ~/.aliases
+
+# node: nvm costs ~0.12s per shell, but node/npm must be on PATH for tools that
+# don't inherit this shell (nvim's ts_lsp), so it loads eagerly on purpose.
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"
