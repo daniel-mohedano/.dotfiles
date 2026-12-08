@@ -1,5 +1,14 @@
-# If you come from bash you might have to change your $PATH.
-export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
+# PATH: user-writable locations first, then whatever the login shell started with.
+# `typeset -U path` keeps the array (and so $PATH) free of duplicate entries.
+typeset -U path
+path=(
+    "$HOME/.cargo/bin"    # rustup shims: cargo, rustc, rustup
+    "$HOME/bin"           # hand-written scripts
+    "$HOME/.local/bin"    # pipx/uv/npm -g, and most installers
+    "/usr/local/bin"      # manual installs; Homebrew on Intel macs
+    $path
+)
+export PATH
 
 # custom configurations
 #[ -f ~/.config-tfm ] && source ~/.config-tfm
@@ -38,5 +47,4 @@ export PATH
 
 # User configuration
 ZVM_VI_INSERT_ESCAPE_BINDKEY=kj
-. "$HOME/.cargo/env" 
 [ -f ~/.aliases ] && source ~/.aliases
